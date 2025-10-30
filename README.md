@@ -1,4 +1,4 @@
-Here's a professional README file for your project:
+README file for your project:
 
 **Create README.md:**
 ```bash
